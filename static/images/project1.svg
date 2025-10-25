@@ -1,0 +1,18 @@
+<svg width="400" height="225" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a2230;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2a3a55;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="225" fill="url(#bg1)"/>
+  <rect x="50" y="40" width="300" height="120" fill="#0f141c" stroke="#6fb1ff" stroke-width="2" rx="8"/>
+  <rect x="70" y="60" width="80" height="20" fill="#6fb1ff" rx="4"/>
+  <rect x="170" y="60" width="60" height="20" fill="#9af0c8" rx="4"/>
+  <rect x="250" y="60" width="80" height="20" fill="#ff6b6b" rx="4"/>
+  <rect x="70" y="100" width="260" height="4" fill="#a9b3bf" rx="2"/>
+  <rect x="70" y="115" width="200" height="4" fill="#a9b3bf" rx="2"/>
+  <rect x="70" y="130" width="180" height="4" fill="#a9b3bf" rx="2"/>
+  <text x="200" y="190" text-anchor="middle" fill="#e7ecf2" font-family="Arial, sans-serif" font-size="16" font-weight="bold">Analytics Dashboard</text>
+  <text x="200" y="210" text-anchor="middle" fill="#a9b3bf" font-family="Arial, sans-serif" font-size="12">Case Operations & KPIs</text>
+</svg>

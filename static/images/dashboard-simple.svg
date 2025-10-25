@@ -1,0 +1,6 @@
+<svg width="400" height="225" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="225" fill="#ff0000"/>
+  <rect x="50" y="50" width="300" height="125" fill="#0000ff"/>
+  <text x="200" y="120" text-anchor="middle" fill="#ffffff" font-family="Arial" font-size="24" font-weight="bold">DASHBOARD</text>
+  <text x="200" y="150" text-anchor="middle" fill="#ffff00" font-family="Arial" font-size="16">TEST IMAGE</text>
+</svg>

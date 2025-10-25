@@ -1,0 +1,57 @@
+<svg width="400" height="225" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="400" height="225" fill="#1a2230"/>
+  
+  <!-- Main Dashboard -->
+  <rect x="30" y="30" width="340" height="140" fill="#0f141c" stroke="#6fb1ff" stroke-width="2" rx="8"/>
+  
+  <!-- Header Bar -->
+  <rect x="40" y="40" width="320" height="25" fill="#2a3a55"/>
+  <text x="200" y="58" text-anchor="middle" fill="#e7ecf2" font-family="Arial" font-size="14" font-weight="bold">Analytics Dashboard</text>
+  
+  <!-- KPI Cards Row 1 -->
+  <rect x="50" y="75" width="70" height="35" fill="#2a3a55" stroke="#6fb1ff" rx="4"/>
+  <text x="85" y="90" text-anchor="middle" fill="#6fb1ff" font-family="Arial" font-size="12" font-weight="bold">1,247</text>
+  <text x="85" y="103" text-anchor="middle" fill="#a9b3bf" font-family="Arial" font-size="9">Cases</text>
+  
+  <rect x="130" y="75" width="70" height="35" fill="#2a3a55" stroke="#9af0c8" rx="4"/>
+  <text x="165" y="90" text-anchor="middle" fill="#9af0c8" font-family="Arial" font-size="12" font-weight="bold">89%</text>
+  <text x="165" y="103" text-anchor="middle" fill="#a9b3bf" font-family="Arial" font-size="9">Success</text>
+  
+  <rect x="210" y="75" width="70" height="35" fill="#2a3a55" stroke="#ff6b6b" rx="4"/>
+  <text x="245" y="90" text-anchor="middle" fill="#ff6b6b" font-family="Arial" font-size="12" font-weight="bold">2.3h</text>
+  <text x="245" y="103" text-anchor="middle" fill="#a9b3bf" font-family="Arial" font-size="9">Avg Time</text>
+  
+  <rect x="290" y="75" width="70" height="35" fill="#2a3a55" stroke="#6fb1ff" rx="4"/>
+  <text x="325" y="90" text-anchor="middle" fill="#6fb1ff" font-family="Arial" font-size="12" font-weight="bold">156</text>
+  <text x="325" y="103" text-anchor="middle" fill="#a9b3bf" font-family="Arial" font-size="9">Pending</text>
+  
+  <!-- Chart Area -->
+  <rect x="50" y="120" width="310" height="40" fill="#1a2230" rx="4"/>
+  
+  <!-- Simple Bar Chart -->
+  <rect x="60" y="145" width="8" height="10" fill="#6fb1ff"/>
+  <rect x="75" y="142" width="8" height="13" fill="#6fb1ff"/>
+  <rect x="90" y="140" width="8" height="15" fill="#6fb1ff"/>
+  <rect x="105" y="138" width="8" height="17" fill="#6fb1ff"/>
+  <rect x="120" y="143" width="8" height="12" fill="#6fb1ff"/>
+  <rect x="135" y="141" width="8" height="14" fill="#6fb1ff"/>
+  <rect x="150" y="139" width="8" height="16" fill="#6fb1ff"/>
+  <rect x="165" y="144" width="8" height="11" fill="#6fb1ff"/>
+  <rect x="180" y="142" width="8" height="13" fill="#6fb1ff"/>
+  <rect x="195" y="140" width="8" height="15" fill="#6fb1ff"/>
+  <rect x="210" y="143" width="8" height="12" fill="#6fb1ff"/>
+  <rect x="225" y="141" width="8" height="14" fill="#6fb1ff"/>
+  <rect x="240" y="139" width="8" height="16" fill="#6fb1ff"/>
+  <rect x="255" y="144" width="8" height="11" fill="#6fb1ff"/>
+  <rect x="270" y="142" width="8" height="13" fill="#6fb1ff"/>
+  <rect x="285" y="140" width="8" height="15" fill="#6fb1ff"/>
+  <rect x="300" y="143" width="8" height="12" fill="#6fb1ff"/>
+  <rect x="315" y="141" width="8" height="14" fill="#6fb1ff"/>
+  <rect x="330" y="139" width="8" height="16" fill="#6fb1ff"/>
+  <rect x="345" y="144" width="8" height="11" fill="#6fb1ff"/>
+  
+  <!-- Title -->
+  <text x="200" y="190" text-anchor="middle" fill="#e7ecf2" font-family="Arial" font-size="16" font-weight="bold">Case Analytics Ops Dashboard</text>
+  <text x="200" y="210" text-anchor="middle" fill="#a9b3bf" font-family="Arial" font-size="12">Real-time KPIs &amp; Performance Metrics</text>
+</svg>

@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+
+{% block content %}
+<header>
+  <h1>Edit Project</h1>
+  <p class="lead">Update project information.</p>
+</header>
+
+<section aria-labelledby="edit-project">
+  <h2 id="edit-project">Edit Project: {{ project.title }}</h2>
+  <div class="card">
+    <form method="POST" action="{{ url_for('update_project', project_id=project.id) }}" novalidate>
+      <div class="field">
+        <label for="title">Project Title <span aria-hidden="true">*</span></label>
+        <input id="title" name="title" type="text" value="{{ project.title }}" required autocomplete="off" aria-describedby="error-title">
+        <div id="error-title" class="error status" role="status" aria-live="polite" hidden>Please enter a project title.</div>
+      </div>
+      
+      <div class="field">
+        <label for="description">Description <span aria-hidden="true">*</span></label>
+        <textarea id="description" name="description" minlength="10" required aria-describedby="error-description">{{ project.description }}</textarea>
+        <div id="error-description" class="error status" role="status" aria-live="polite" hidden>Please enter a description (at least 10 characters).</div>
+      </div>
+      
+      <div class="field">
+        <label for="image_filename">Image Filename <span aria-hidden="true">*</span></label>
+        <select id="image_filename" name="image_filename" required aria-describedby="error-image">
+          <option value="">Select an image...</option>
+          {% for image in available_images %}
+          <option value="{{ image }}" {% if image == project.image_filename %}selected{% endif %}>{{ image }}</option>
+          {% endfor %}
+        </select>
+        <div id="error-image" class="error status" role="status" aria-live="polite" hidden>Please select an image.</div>
+        <div class="help">Choose from available images in the static/images folder.</div>
+      </div>
+      
+      <div class="card-actions">
+        <button class="btn primary" type="submit">Update Project</button>
+        <a class="btn" href="{{ url_for('projects') }}">Cancel</a>
+      </div>
+    </form>
+  </div>
+</section>
+
+<style>
+select {
+  width: 100%;
+  padding: 0.7rem 0.8rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border);
+  background: #0f141c;
+  color: var(--color-text);
+}
+
+select:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+</style>
+{% endblock %}
